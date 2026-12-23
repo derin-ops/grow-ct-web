@@ -16,7 +16,8 @@ research.css      Styles for the research paper (homepage section + paper page, 
 research/         index.html — full text of "Struggles of a Zip Code".
 styles.css        All other styling. CSS custom properties at the top control the palette.
 main.js           Nav behaviour, scroll animations, event calendar, form handling.
-assets/           logo.png, hero-produce.jpg, garden-farm.jpg,
+assets/           logo.png, hero-produce.webp (homepage), hero-produce.jpg (link previews),
+                  garden-farm.jpg,
                   growct-vision-v1.mp4 + growct-vision-poster-v1.jpg (vision video),
                   struggles-of-a-zip-code.pdf (the paper + Works Cited)
 _headers          Security + caching headers (Cloudflare).
@@ -120,5 +121,5 @@ These are placeholders in the current draft and must be replaced:
   last version with it is commit `2016a42`: `git show 2016a42:index.html`, and the
   same for `styles.css` and `main.js`. The Formspree waitlist form `xbgjzrro` still exists.
 
-- Images are unoptimized (~600 KB total). If page weight becomes a concern, convert
-  `hero-produce.jpg` and `garden-farm.jpg` to WebP.
+- `garden-farm.jpg` is still unoptimized (~240 KB, lazy-loaded). If page weight becomes
+  a concern, convert it to WebP.
